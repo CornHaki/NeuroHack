@@ -1,37 +1,47 @@
-# 🧠 NeuroMemory: Infinite Context for AI Agents
-### *The Cure for LLM Amnesia. Real-time, Long-term Memory for 1,000+ Turn Conversations.*
+<div align="center">
+  <img src="https://ui-avatars.com/api/?name=NM&background=0D1117&color=00FF00&size=120" alt="NeuroMemory Logo" width="120" height="120" style="border-radius: 20px;" />
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge&logo=python)
-![Streamlit](https://img.shields.io/badge/Frontend-Streamlit-red?style=for-the-badge&logo=streamlit)
-![LangChain](https://img.shields.io/badge/Orchestration-LangChain-green?style=for-the-badge&logo=langchain)
-![Groq](https://img.shields.io/badge/AI_Engine-Groq_Llama3-orange?style=for-the-badge&logo=nvidia)
+  # 🧠 NeuroMemory
+  **Infinite Context for AI Agents**
+
+  *The cure for LLM amnesia. Real-time, long-term memory for 1,000+ turn conversations.*
+
+  [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](#)
+  [![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](#)
+  [![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)](#)
+  [![Groq](https://img.shields.io/badge/Groq_Llama_3-F55036?style=for-the-badge&logo=nvidia&logoColor=white)](#)
+</div>
 
 ---
 
 ## 🚨 The Problem: "The Goldfish Effect"
-Modern LLMs have a fatal flaw: **Context Windows**.
-* **They Forget:** As a conversation grows (100+ turns), early facts are pushed out.
-* **They are Slow:** Feeding 50,000 tokens of history into a model for every query creates massive latency.
-* **They are Expensive:** Re-processing the same history costs money with every API call.
 
-**The Challenge:** How do you make an AI remember a user's name mentioned in Turn 1 while answering a question in Turn 1,000—without crashing the system?
+Modern Large Language Models (LLMs) have a fatal architectural flaw: **Context Windows**.
+
+* **Amnesia:** As a conversation scales past 100+ turns, early facts and user preferences are pushed out of the context window.
+* **Latency:** Brute-forcing 50,000 tokens of history into a prompt for every single query creates massive processing delays.
+* **Cost Inefficiency:** Re-processing identical historical tokens with every API call geometrically inflates operational costs.
+
+**The Challenge:** How do you make an AI remember a user's name mentioned in Turn 1 while accurately answering a complex query in Turn 1,000—without crashing the system or spiking latency?
 
 ---
 
 ## 💡 The Solution: NeuroMemory Architecture
-**NeuroMemory** is an intelligent memory layer that sits *between* the user and the LLM. It acts as a hippocampal index for AI, decoupling "processing" (LLM) from "storage" (Vector Database).
 
-Instead of forcing the LLM to read the entire chat history, our system:
-1.  **Extracts** key facts automatically in the background.
-2.  **Embeds** them into a lightweight vector store.
-3.  **Retrieves** only the *precise* memories relevant to the current query.
-4.  **Injects** context dynamically at runtime.
+**NeuroMemory** is an intelligent, high-speed memory layer sitting between the user and the LLM. It acts as a hippocampal index for AI, decoupling "cognitive processing" (the LLM) from "information storage" (the Vector Database).
+
+Instead of forcing the LLM to read the entire chat history, NeuroMemory dynamically curates the prompt:
+1.  **Extracts:** Automatically identifies and extracts key facts in the background.
+2.  **Embeds:** Converts facts into high-dimensional vectors via a lightweight, local model.
+3.  **Retrieves:** Fetches *only* the precise memories relevant to the user's current query.
+4.  **Injects:** Seamlessly injects this context into the LLM prompt at runtime.
 
 ### 🚀 Key Features
-* **⚡ Zero-Latency Retrieval:** Uses local embeddings (`all-MiniLM-L6-v2`) and optimized cosine similarity to fetch memories in <200ms.
-* **📚 Infinite Context:** effectively scales to 1,000, 10,000, or 1M+ turns without increasing LLM prompt size.
-* **🧠 Self-Updating:** The AI decides *what* is worth remembering (facts/preferences) vs. what is noise (chitchat).
-* **🛡️ Hackathon-Optimized:** Includes a "Time Travel" simulation script to instantly generate and prove 1,000-turn recall capabilities.
+
+* **⚡ Zero-Latency Retrieval:** Utilizes local embeddings (`all-MiniLM-L6-v2`) and optimized cosine similarity to fetch exact memories in <200ms.
+* **📚 Infinite Context Scaling:** Effectively scales to 1,000, 10,000, or 1M+ conversation turns without increasing the LLM prompt size or cost.
+* **🧠 Self-Updating Intelligence:** The AI autonomously determines what is worth retaining (facts, logic, preferences) versus what to discard (noise, chitchat).
+* **🛡️ Hackathon-Optimized:** Includes a custom "Time Travel" simulation script to instantly generate, test, and prove 1,000-turn recall capabilities.
 
 ---
 
@@ -39,15 +49,15 @@ Instead of forcing the LLM to read the entire chat history, our system:
 
 | Component | Technology | Why we chose it |
 | :--- | :--- | :--- |
-| **LLM Engine** | **Groq (Llama-3.3-70B)** | Blazing fast inference (300+ tokens/s) for real-time feel. |
-| **Orchestration** | **LangChain** | Robust framework for chaining extraction and retrieval. |
-| **Embeddings** | **HuggingFace (MiniLM)** | Local, privacy-first, and free vector generation. |
-| **Frontend** | **Streamlit** | Interactive, clean UI for live demos. |
-| **Memory Store** | **JSON / Vector Hybrid** | Custom lightweight implementation for portability and speed. |
+| **LLM Engine** | **Groq (Llama-3.3-70B)** | Blazing fast inference (300+ tokens/s) for a seamless, real-time UX. |
+| **Orchestration** | **LangChain** | Robust, industry-standard framework for chaining extraction and retrieval. |
+| **Embeddings** | **HuggingFace (MiniLM)** | Local, privacy-first, and zero-cost vector generation. |
+| **Frontend** | **Streamlit** | Rapid deployment of an interactive, clean UI for live demonstrations. |
+| **Memory Store** | **JSON / Vector Hybrid** | Custom lightweight implementation prioritizing portability and retrieval speed. |
 
 ---
 
-## 📸 How It Works (Architecture)
+## 📸 System Architecture
 
 ```mermaid
 graph TD
@@ -55,6 +65,21 @@ graph TD
     B --> C{Vector Search}
     C -->|Query Vector| D[(Memory Store - 1000 Items)]
     D -->|Top 3 Matches| E[Context Injection]
-    E --> F[LLM Prompt]
+    E --> F[LLM Prompt Builder]
     F --> G[Groq / Llama 3]
     G --> H[Response: 'Your code is BlueMonkey99']
+    
+    classDef primary fill:#F55036,stroke:#fff,stroke-width:2px,color:#fff;
+    classDef secondary fill:#1C3C3C,stroke:#fff,stroke-width:2px,color:#fff;
+    class G primary;
+    class B,C,D,E,F secondary;
+```
+
+---
+
+## 🚀 Getting Started
+Follow these steps to run the NeuroMemory environment locally.
+
+Prerequisites:
+- Python 3.10+
+- A Groq API Key
