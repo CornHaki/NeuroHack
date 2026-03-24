@@ -83,3 +83,46 @@ Follow these steps to run the NeuroMemory environment locally.
 Prerequisites:
 - Python 3.10+
 - A Groq API Key
+
+### Installation:
+  1. **Clone the repository:**
+  ```bash
+  git clone https://github.com/CornHaki/NeuroMemory.git
+  cd NeuroMemory
+  ```
+  2. **Create a virtual environment:**
+  ```bash
+  python -m venv venv
+  source venv/bin/activate  # On Windows: venv\Scripts\activate
+  ```
+  3. **Install dependencies:**
+  ```bash
+  pip install -r requirements.txt
+  ```
+  4. **Environment Setup:** 
+  Create a `.env` file in the root directory and add your Groq API key:
+  ```bash
+  GROQ_API_KEY=your_api_key_here
+  ```
+  5. **Run the Application:**
+  ```bash
+  streamlit run app.py
+  ```
+
+  ---
+
+  ## 🧪 Running the "Time Travel" Simulation
+
+  To test the infinite recall capabilities without typing 1,000 messages manually, run our simulation script:
+
+  ```bash
+  python simulate_memory.py --turns 1000
+  ```
+
+---
+
+<div align="center">
+
+
+<i>Built to make AI remember the things that matter.</i>
+</div>
