@@ -10,4 +10,4 @@ pydantic
 langchain-huggingface
 langchain-groq
 langchain-community
-sentance-transformers
+sentence-transformers
