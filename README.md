@@ -81,14 +81,15 @@ graph TD
 Follow these steps to run the NeuroMemory environment locally.
 
 Prerequisites:
-- Python 3.10+
+- Python 3.10 or newer
 - A Groq API Key
+- The first run may download the MiniLM embedding model.
 
 ### Installation:
   1. **Clone the repository:**
   ```bash
-  git clone https://github.com/CornHaki/NeuroMemory.git
-  cd NeuroMemory
+  git clone https://github.com/CornHaki/NeuroHack.git
+  cd NeuroHack
   ```
   2. **Create a virtual environment:**
   ```bash
@@ -97,10 +98,10 @@ Prerequisites:
   ```
   3. **Install dependencies:**
   ```bash
-  pip install -r requirements.txt
+  pip install -r memory_agent/requirements.txt
   ```
   4. **Environment Setup:** 
-  Create a `.env` file in the root directory and add your Groq API key:
+  Create a `memory_agent/.env` file in the root directory and add your Groq API key:
   ```bash
   GROQ_API_KEY=your_api_key_here
   ```
