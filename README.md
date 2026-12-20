@@ -121,6 +121,23 @@ Prerequisites:
 
 ---
 
+## 🎮 How to Test the Demo (Judges Guide)
+Once the UI is running in your browser, follow these steps to verify functionality:
+ #### 1. Verify Scale:
+- Open the **Sidebar** (left panel).
+- Click **"Refresh Memory View"**.
+- Confirm that **1,000 stored vectors** are listed.  
+  This indicates that the simulation executed successfully.
+#### 2. Ask a "Turn 1" Question:
+- Type: ```"What is my secret code?"```
+- **Witness Retrieval:** The agent will ignore the 999 "distractor" memories and correctly retrieve the fact injected at Turn 1 (`BlueMonkey99`).
+#### 3. Test New Memories:
+- Type: ```"My favorite color is neon purple."```
+#### 4. Test Recall:
+- Ask: ```"What should I wear to the party?"```
+- **Result:** The agent will suggest neon purple items, proving it combined old context with new context.
+---
+
 <div align="center">
 
 
