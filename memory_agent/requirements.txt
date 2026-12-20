@@ -8,3 +8,6 @@ python-dotenv
 streamlit
 pydantic
 langchain-huggingface
+langchain-groq
+langchain-community
+sentance-transformers
